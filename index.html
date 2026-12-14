@@ -161,7 +161,21 @@
 
     <section class="closing-banner" aria-labelledby="closing-title">
       <svg class="closing-art" viewBox="0 0 1522 512" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Produkt leczniczy OTC" xmlns="http://www.w3.org/2000/svg">
-        <image href="assets/img/cta-original-photo.png" width="1522" height="512" />
+        <defs>
+          <linearGradient id="closing-overlay" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#0A2EA2" stop-opacity="0" />
+            <stop offset="40%" stop-color="#0A2EA2" stop-opacity="0" />
+            <stop offset="100%" stop-color="#0033D9" stop-opacity="1" />
+          </linearGradient>
+          <linearGradient id="closing-shade" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="40%" stop-color="#000" stop-opacity="0" />
+            <stop offset="70%" stop-color="#000" stop-opacity="0.3" />
+            <stop offset="100%" stop-color="#000" stop-opacity="0.55" />
+          </linearGradient>
+        </defs>
+        <image href="assets/img/cta-original-photo.webp" width="1522" height="512" />
+        <rect class="closing-overlay" width="1522" height="512" fill="url(#closing-overlay)" />
+        <rect width="1522" height="512" fill="url(#closing-shade)" />
         <text class="closing-otc" transform="translate(77 180) rotate(-90)" text-anchor="middle">Produkt leczniczy OTC</text>
       </svg>
       <div class="container closing-layout">

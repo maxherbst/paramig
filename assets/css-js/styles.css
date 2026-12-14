@@ -420,6 +420,7 @@ footer a:hover { text-decoration: underline; }
 .benefit-card.is-open .benefit-description { grid-template-rows: 1fr; opacity: 1; visibility: visible; }
 .closing-banner { position: relative; isolation: isolate; background: #28231f; }
 .closing-art { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.closing-overlay { mix-blend-mode: multiply; }
 .closing-otc { font-family: 'Montserrat', sans-serif; font-size: 9px; font-weight: 400; fill: #fff; stroke: none; filter: none; text-shadow: none; }
 @media (min-width: 640px) and (max-width: 1023px) {
   .benefit-copy { left: 10px; right: 10px; bottom: 28px; }
